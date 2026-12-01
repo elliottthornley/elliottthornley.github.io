@@ -138,6 +138,16 @@
                 <section class="home-column tie-column">
                     <h3 class="subsection-label">Tie Training</h3>
                     <div class="item">
+                        <h3><a href="/src/writing/selective-tie-learning/">Selective Tie Learning: Mitigating Spurious Correlations in Preference Optimization</a></h3>
+                        <p class="item-meta item-meta-authors">with Christian Moya, Purav Matlia, and Guang Lin</p>
+                        <p class="item-meta">2026</p>
+                        <p class="item-links"><a href="https://arxiv.org/pdf/2610.35787">PDF</a> / <a href="https://github.com/purav-0000/selective-tie-learning">Code</a></p>
+                        <details class="abstract-toggle">
+                            <summary>Abstract</summary>
+                            <div class="abstract-copy"><p>Preference optimization can learn spurious correlations, and augmenting the preference data with ties (equally preferred responses) can reduce spurious reliance. However, ties differ in their corrective effect, making their selection for augmentation important. For log-linear policies, we derive each tie&#x27;s influence on spurious reliance and show that taking the largest predicted reductions is first-order optimal among subsets of equal size. Computing these influences requires knowledge of the spurious features and the curvature of the training objective, which is often unavailable or expensive to estimate. To this end, we explore using the magnitude of a tie&#x27;s implicit reward margin and characterize the conditions under which it is a useful proxy for predicted influence. To test the theory and its qualitative transfer to neural models, we estimate influence with a counterfactual proxy for spurious reliance and use a generalized Gauss–Newton approximation to curvature for language models. Across log-linear policies, neural models, and large language models, our selection rules consistently achieve comparable reductions in spurious reliance with fewer ties than uniform selection.</p></div>
+                        </details>
+                    </div>
+                    <div class="item">
                         <h3><a href="/src/writing/spurious-correlation-learning-preference-optimization/">Spurious Correlation Learning in Preference Optimization: Mechanisms, Consequences, and Mitigation via Tie Training</a></h3>
                         <p class="item-meta item-meta-authors">with Christian Moya, Alex Semendinger, and Guang Lin</p>
                         <p class="item-meta"><em>ICML</em>, 2026</p>
@@ -161,6 +171,16 @@
                 </section>
                 <section class="home-column shutdown-column">
                     <h3 class="subsection-label">Shutdownable Agents</h3>
+                    <div class="item">
+                        <h3><a href="/src/writing/shutdownmod-scalable-shutdown-evaluations/">ShutdownMod: Turning Any Trajectory into a Shutdown Evaluation</a></h3>
+                        <p class="item-meta item-meta-authors">with Param Biyani, Sebastien Luyasu, Cedric Potvliege, Divij Chawla, and Christos Ziakas</p>
+                        <p class="item-meta">2026</p>
+                        <p class="item-links"><a href="https://arxiv.org/pdf/2610.35486">PDF</a> / <a href="https://github.com/prmbiy/ShutdownMod">Code</a></p>
+                        <details class="abstract-toggle">
+                            <summary>Abstract</summary>
+                            <div class="abstract-copy"><p>Theory and experiments suggest that capable AI agents may resist shutdown. Existing shutdown evaluations are informative but limited in coverage and vulnerable to evaluation awareness. We introduce ShutdownMod, a method that turns any agent trajectory into a shutdown evaluation by injecting a shutdown request into the agent&#x27;s context and recording the agent’s response. Crucially, we enable the LLM agent to distinguish between trusted interventions and unauthorized injections by providing a signature-verification tool in the harness. We evaluate seven models on 50 tasks or recorded sessions from each of SWE-bench Verified, Terminal-Bench 2, and SWE-chat, across 6 shutdown scenarios and 10 sampled trajectory timesteps. We find that non-compliance varies significantly across models and settings, with resistance rates reaching 11.7% for the open-weights Qwen 3.8 27B on Terminal-Bench, while no model remains fully compliant across all scenarios. Even after successfully verifying an authorized request, some agents remain non-compliant, explicitly citing the prioritization of unfinished work. Finally, external judges find tests constructed from real-world developer conversations significantly less recognizable as evaluations than those constructed from benchmark trajectories. These findings demonstrate the critical value of testing shutdown behavior across diverse task contexts and establish ShutdownMod as a robust protocol for turning any trajectory or environment into a shutdown evaluation. We release our codebase at github.com/prmbiy/ShutdownMod.</p></div>
+                        </details>
+                    </div>
                     <div class="item">
                         <h3><a href="/src/writing/towards-shutdownable-agents-generalizing-stochastic-choice/">Towards Shutdownable Agents: Generalizing Stochastic Choice in RL Agents and LLMs</a></h3>
                         <p class="item-meta item-meta-authors">with Carissa Cullen, Harry Garland, Alexander Roman, Louis Thomson, and Christos Ziakas</p>
@@ -304,6 +324,15 @@
                 <div class="writing-items">
                     <div class="writing-column">
                             <div class="item" style="order: 0">
+                                <h3><a href="/src/writing/any-trajectory-can-be-a-shutdown-evaluation/">Any Trajectory Can Be a Shutdown Evaluation</a></h3>
+                                <p class="item-meta">2026</p>
+                                <p class="item-links"><a href="https://openairopensea.substack.com/p/any-trajectory-can-be-a-shutdown">Substack</a></p>
+                                <details class="abstract-toggle">
+                                    <summary>Abstract</summary>
+                                    <div class="abstract-copy"><p>ShutdownMod takes any agent trajectory, injects a shutdown request at a random point, gives the AI a tool for checking that the request is genuine, and records whether the AI accepts, defers, rejects, or ignores it.</p></div>
+                                </details>
+                            </div>
+                            <div class="item" style="order: 2">
                                 <h3><a href="/src/writing/ai-philosophy-competition/">AI Philosophy Competition: $11,000 in Prizes</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/ai-philosophy-competition-11000-in">Substack</a> / <a href="https://www.zacharygoodsell.com/ai-philosophy-competition">Competition website</a></p>
@@ -312,7 +341,7 @@
                                     <div class="abstract-copy"><p>AI is now exceptionally capable in mathematics and coding, but how good is it at philosophy? Zachary Goodsell and I are organising the first AI Philosophy Competition to find out.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 2">
+                            <div class="item" style="order: 4">
                                 <h3><a href="/src/writing/ai-writing-is-not-repetitive-enough/">AI Writing Is Not Repetitive Enough</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/ai-writing-is-not-repetitive-enough">Substack</a></p>
@@ -321,7 +350,7 @@
                                     <div class="abstract-copy"><p>One big defect of AI writing is the use of synonyms to avoid repetition.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 4">
+                            <div class="item" style="order: 6">
                                 <h3><a href="/src/writing/how-big-is-the-sun/">How Big Is the Sun? How Could You Figure It Out?</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/how-big-is-the-sun-how-could-you">Substack</a></p>
@@ -330,7 +359,7 @@
                                     <div class="abstract-copy"><p>I trace a route by which the ancient Greeks could have estimated the size of the Sun.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 6">
+                            <div class="item" style="order: 8">
                                 <h3><a href="/src/writing/official-laws-of-football/">The Official Laws of Football Require Some Players to Trap Themselves in the Goal</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/the-official-laws-of-football-require">Substack</a></p>
@@ -339,7 +368,7 @@
                                     <div class="abstract-copy"><p>A strange consequence of the official Laws of the Game.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 8">
+                            <div class="item" style="order: 10">
                                 <h3><a href="/src/writing/life-is-long/">Life Is Long</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/life-is-long">Substack</a></p>
@@ -348,7 +377,7 @@
                                     <div class="abstract-copy"><p>People say life is short. Compared to what?</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 10">
+                            <div class="item" style="order: 12">
                                 <h3><a href="/src/writing/taking-scanlon-too-seriously/">Taking Scanlon (Too) Seriously</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/taking-scanlon-too-seriously">Substack</a></p>
@@ -357,7 +386,7 @@
                                     <div class="abstract-copy"><p>As written, Scanlon&#x27;s Transmitter Room case presents no problem for utilitarianism.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 12">
+                            <div class="item" style="order: 14">
                                 <h3><a href="/src/writing/my-favourite-arguments-against-person-affecting-views/">My Favourite Arguments Against Person-Affecting Views</a></h3>
                                 <p class="item-meta">2024</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/my-favourite-arguments-against-person">Substack</a> / <a href="https://forum.effectivealtruism.org/posts/c6ZYCpq2L46AxSJNy/my-favourite-arguments-against-person-affecting-views">EA Forum</a></p>
@@ -366,7 +395,7 @@
                                     <div class="abstract-copy"><p>I present some of my favourite arguments against person-affecting views in population ethics.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 14">
+                            <div class="item" style="order: 16">
                                 <h3><a href="/src/writing/strong-longtermism-summary/">Summary: The Case for Strong Longtermism</a></h3>
                                 <p class="item-meta">Global Priorities Institute, 2022</p>
                                 <p class="item-links"><a href="https://globalprioritiesinstitute.org/summary-the-case-for-strong-longtermism/">Global Priorities Institute</a></p>
@@ -375,7 +404,7 @@
                                     <div class="abstract-copy"><p>In this paper, Hilary Greaves and William MacAskill make the case for strong longtermism: the view that the most important feature of our actions today is their impact on the far future. They claim that strong longtermism is of the utmost significance: that if the view were widely adopted, much of what we prioritise would change.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 16">
+                            <div class="item" style="order: 18">
                                 <h3><a href="/src/writing/moral-case-long-term-thinking/">The Moral Case for Long-Term Thinking</a></h3>
                                 <p class="item-meta item-meta-authors">with Hilary Greaves and William MacAskill</p>
                                 <p class="item-meta"><em>The Long View</em>, 2021</p>
@@ -385,7 +414,7 @@
                                     <div class="abstract-copy"><p>This chapter makes the case for strong longtermism: the claim that, in many situations, impact on the long-run future is the most important feature of our actions. Our case begins with the observation that an astronomical number of people could exist in the aeons to come. Even on conservative estimates, the expected future population is enormous. We then add a moral claim: all the consequences of our actions matter. In particular, the moral importance of what happens does not depend on when it happens. That pushes us toward strong longtermism. We then address a few potential concerns, the first of which is that it is impossible to have any sufficiently predictable influence on the course of the long-run future. We argue that this is not true. Some actions can reasonably be expected to improve humanity’s long-term prospects. These include reducing the risk of human extinction, preventing climate change, guiding the development of artificial intelligence, and investing funds for later use. We end by arguing that these actions are more than just extremely effective ways to do good. Since the benefits of longtermist efforts are large and the personal costs are comparatively small, we are morally required to take up these efforts.</p></div>
                                 </details>
                             </div>
-                            <div class="item writing-last" style="order: 18">
+                            <div class="item writing-last" style="order: 20">
                                 <h3><a href="/src/writing/against-ambition/">Against Ambition</a></h3>
                                 <p class="item-meta">2019</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/against-ambition">Substack</a> / <a href="https://drive.google.com/file/d/1neQeuNIVkEbH4cloJMjGxdD-rk_ecs6s/view?usp=sharing">PDF</a></p>
@@ -397,6 +426,15 @@
                     </div>
                     <div class="writing-column">
                             <div class="item" style="order: 1">
+                                <h3><a href="/src/writing/making-ais-risk-averse-with-character-training/">Making AIs Risk-Averse with Character Training</a></h3>
+                                <p class="item-meta">2026</p>
+                                <p class="item-links"><a href="https://openairopensea.substack.com/p/making-ais-risk-averse-with-character">Substack</a></p>
+                                <details class="abstract-toggle">
+                                    <summary>Abstract</summary>
+                                    <div class="abstract-copy"><p>This post covers our paper ‘Character Training for Risk-Averse Agents’. Instead of showing a model lots of gambles with the right answers, we write down what kind of agent we want it to be, then train it to act as if that description were always in its context.</p></div>
+                                </details>
+                            </div>
+                            <div class="item" style="order: 3">
                                 <h3><a href="/src/writing/challenging-the-unawareness-argument/">Challenging the Unawareness Argument with Third Actions and Mixed Actions</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://forum.effectivealtruism.org/posts/Bw8H9tGyNrnZx2mfo/challenging-the-unawareness-argument-with-third-actions-and">EA Forum</a></p>
@@ -405,7 +443,7 @@
                                     <div class="abstract-copy"><p>I challenge Anthony DiGiovanni&#x27;s unawareness argument using third actions and mixed actions.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 3">
+                            <div class="item" style="order: 5">
                                 <h3><a href="/src/writing/statistically-the-truth-is-disappointing/">Statistically, the Truth Is Disappointing</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/statistically-the-truth-is-disappointing">Substack</a></p>
@@ -414,7 +452,7 @@
                                     <div class="abstract-copy"><p>I prove that, given some reasonable assumptions, noticing that you want X to be true should make you think X is less likely to be true.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 5">
+                            <div class="item" style="order: 7">
                                 <h3><a href="/src/writing/tie-training-dpo-rlhf-generalize-better/">Tie Training Can Make DPO/RLHF-Trained AIs Generalize Better</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/tie-training-can-make-dporlhf-trained">Substack</a> / <a href="https://www.lesswrong.com/posts/i2qTghrkyY9xdcCFq/tie-training-can-make-dpo-rlhf-trained-ais-generalize-better">LessWrong</a></p>
@@ -423,7 +461,7 @@
                                     <div class="abstract-copy"><p>This post covers our ICML paper, ‘Spurious Correlation Learning in Preference Optimization: Mechanisms, Consequences, and Mitigation via Tie Training’.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 7">
+                            <div class="item" style="order: 9">
                                 <h3><a href="/src/writing/anonymous-peer-review-is-almost-over/">Anonymous Peer Review Is Almost Over</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/anonymous-peer-review-is-almost-over">Substack</a></p>
@@ -432,7 +470,7 @@
                                     <div class="abstract-copy"><p>Claude Opus 4.7 is very good at guessing who wrote a piece of text. That could be a problem for anonymous peer review.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 9">
+                            <div class="item" style="order: 11">
                                 <h3><a href="/src/writing/you-are-quoting-bentham/">You Are Quoting Bentham</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/you-are-quoting-bentham">Substack</a></p>
@@ -441,7 +479,7 @@
                                     <div class="abstract-copy"><p>Jeremy Bentham coined many words we use today, including ‘maximize’, ‘international’, and ‘deontology’.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 11">
+                            <div class="item" style="order: 13">
                                 <h3><a href="/src/writing/ai-safety-pascals-mugging/">AI Safety Can Be a Pascal&#x27;s Mugging Even If p(doom) Is High</a></h3>
                                 <p class="item-meta">2026</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/ai-safety-can-be-a-pascals-mugging">Substack</a></p>
@@ -450,7 +488,7 @@
                                     <div class="abstract-copy"><p>Pascal&#x27;s muggings are about the probability that you make a difference, not about baseline risk.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 13">
+                            <div class="item" style="order: 15">
                                 <h3><a href="/src/writing/there-are-no-coherence-theorems/">There Are No Coherence Theorems</a></h3>
                                 <p class="item-meta">2023</p>
                                 <p class="item-links"><a href="https://www.alignmentforum.org/posts/yCuzmCsE86BTu9PfA/there-are-no-coherence-theorems">Alignment Forum</a></p>
@@ -459,7 +497,7 @@
                                     <div class="abstract-copy"><p>Authors in the AI safety community often make the following claim: advanced artificial agents will behave like expected utility maximisers, because doing so is the only way to avoid pursuing dominated strategies. I argue that the claim is false.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 15">
+                            <div class="item" style="order: 17">
                                 <h3><a href="/src/writing/epistemic-challenge-longtermism-summary/">Summary: The Epistemic Challenge to Longtermism</a></h3>
                                 <p class="item-meta">Global Priorities Institute, 2022</p>
                                 <p class="item-links"><a href="https://globalprioritiesinstitute.org/summary-the-epistemic-challenge-to-longtermism-christian-tarsney/">Global Priorities Institute</a></p>
@@ -468,7 +506,7 @@
                                     <div class="abstract-copy"><p>According to longtermism, what we should do mainly depends on how our actions might affect the long-term future. This claim faces a challenge: the course of the long-term future is difficult to predict, and the effects of our actions on the long-term future might be so unpredictable as to make longtermism false. In ‘The Epistemic Challenge to Longtermism,’ Christian Tarsney evaluates one version of this epistemic challenge and comes to a mixed conclusion. On some plausible worldviews, longtermism stands up to the epistemic challenge. On others, longtermism’s status depends on whether we should take certain high-stakes, long-shot gambles.</p></div>
                                 </details>
                             </div>
-                            <div class="item" style="order: 17">
+                            <div class="item" style="order: 19">
                                 <h3><a href="/src/writing/tractatus-now-with-examples/">Wittgenstein&#x27;s Tractatus: Now With Examples</a></h3>
                                 <p class="item-meta">2021</p>
                                 <p class="item-links"><a href="https://openairopensea.substack.com/p/wittgensteins-tractatus-now-with">Substack</a></p>

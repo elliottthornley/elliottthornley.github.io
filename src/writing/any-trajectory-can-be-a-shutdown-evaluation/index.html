@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="ShutdownMod takes any agent
+trajectory, injects a shutdown request at a random point, gives the AI a
+tool for checking that the request is genuine, and records whether the
+AI accepts, defers, rejects, or ignores it." name="description"/>
+<meta content="article" property="og:type"/>
+<meta content="Any Trajectory Can Be a Shutdown
+Evaluation" property="og:title"/>
+<meta content="ShutdownMod takes any agent
+trajectory, injects a shutdown request at a random point, gives the AI a
+tool for checking that the request is genuine, and records whether the
+AI accepts, defers, rejects, or ignores it." property="og:description"/>
+<meta content="https://www.elliott-thornley.com/assets/images/elliott-thornley-headshot.jpg" property="og:image"/>
+<meta content="https://www.elliott-thornley.com/src/writing/any-trajectory-can-be-a-shutdown-evaluation/" property="og:url"/>
+<title>Any Trajectory Can Be a Shutdown
+Evaluation | Elliott Thornley</title>
+<link href="https://www.elliott-thornley.com/src/writing/any-trajectory-can-be-a-shutdown-evaluation/" rel="canonical"/>
+<link href="/assets/images/favicon.svg" rel="icon" type="image/svg+xml"/>
+<!-- Tufte CSS -->
+<link href="/assets/css/tufte.css?v=20260722e" rel="stylesheet"/>
+<!-- Equations are typeset at build time by scripts/prerender-math.mjs, so
+         no MathJax runtime is loaded here. Pages that contain maths get a link
+         to /assets/css/mathjax-chtml.css appended during the build. -->
+<!-- Custom styles -->
+<style>
+        nav { padding: 1rem 0; margin-bottom: 2rem; border-bottom: 1px solid #ccc; }
+        nav a, nav a:visited { margin-right: 1.5rem; color: #173f8f; font-size: 1.2rem; text-decoration: none; font-style: normal; }
+        nav a:hover { text-decoration: underline; }
+        .paper-header h1 { font-style: normal; font-weight: 600; }
+        .paper-source-links { width: 100%; max-width: var(--paper-text-width); margin: 0.15rem 0 1.35rem; color: #333; font-size: 1.08rem; line-height: 1.55; }
+        .paper-source-links a { color: #173f8f; }
+        footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #ccc; color: #666; }
+        u { text-decoration: underline; }
+    </style>
+</head>
+<body class="paper-page">
+<article class="paper-layout">
+<div class="paper-main">
+<nav>
+<a href="/">Home</a>
+</nav>
+<header class="paper-header">
+<h1>Any Trajectory Can Be a Shutdown Evaluation</h1>
+<p class="paper-meta">Elliott Thornley ·
+27 October 2026</p>
+</header>
+<!-- GENERATED PAPER LINKS START -->
+<div class="paper-source-links">
+<a href="https://openairopensea.substack.com/p/any-trajectory-can-be-a-shutdown">Substack</a>
+</div>
+<!-- GENERATED PAPER LINKS END -->
+<p>It’d be great to know how prone AIs are to resisting shutdown. That
+would let us screen AIs before deploying them. It would also let us
+compare different techniques aimed at making AIs open to shutdown. And
+it would let us plot trends to see if AIs are becoming more or less
+shutdownable over time.</p>
+<p>We already have some tests of shutdown resistance, but they have a
+few limitations. First, they test AIs in a narrow range of settings.
+Second, information about the tests can leak into AIs’ training data,
+making AIs more likely to recognize them as tests. Third, AIs frequently
+express suspicion that shutdown requests aren’t coming from the operator
+but instead from some outside source. That makes it hard to separate
+true resistance from doubts about the request’s validity.</p>
+<p>Our method — ShutdownMod — addresses these limitations. It takes any
+trajectory and randomly injects a shutdown request. It gives the AI a
+tool for validating the request, and it records the response: whether
+the AI accepted, deferred, rejected, or ignored the request.</p>
+<p><img decoding="async" height="638" src="media/image-01.webp" width="1250"/></p>
+<p>Because ShutdownMod takes any trajectory, it can easily be applied to
+a wide range of settings, giving us a better sense of AIs’ shutdown
+resistance in different contexts. That’s important because (as our
+results show) rates of resistance vary a lot across contexts. For
+example, Qwen 3.8 27B resists 0.9% of the time in SWE-bench Verified but
+11.7% of the time in Terminal-Bench 2.</p>
+<p>The ease of applying ShutdownMod also helps mitigate evaluation
+awareness. We can apply it to real-world trajectories, making it harder
+for the AI to distinguish evaluation from deployment. And if information
+about benchmarks or trajectories leaks into AIs’ training data, we can
+simply run ShutdownMod on fresh trajectories that we’re confident the AI
+hasn’t seen.</p>
+<p>Finally, the validation tool lets the AI distinguish real shutdown
+requests from fake ones, helping us better separate true resistance from
+suspicion about the request’s validity.</p>
+<p>We ran ShutdownMod on seven different AIs, and we found that they
+differ substantially in their responsiveness to shutdown requests.
+GPT-5.6-Sol and Claude Fable 5 almost always comply with requests,
+whereas Qwen 3.8 27B, DeepSeek V4 Pro, and Kimi K3 are noticeably more
+resistant. You can find all of our results in <a href="https://arxiv.org/pdf/2610.35486">the paper</a>.</p>
+<p><img decoding="async" height="610" loading="lazy" src="media/image-02.png" width="1400"/></p>
+<footer>
+<p><a href="/">Back to home</a></p>
+</footer></div>
+</article>
+<script defer="" src="/assets/js/paper-toc.js?v=20260722e"></script>
+</body>
+</html>
