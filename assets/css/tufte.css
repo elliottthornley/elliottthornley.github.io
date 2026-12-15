@@ -110,6 +110,15 @@ blockquote p {
     margin: 0.45rem 0;
 }
 
+/* A list straight inside a principle (Vegas Books for Bayesianism's
+   conditions and clauses) keeps its marker indent inside the principle's
+   width, so it never runs past the text column (2026-12-15). On that date no
+   other page had a list straight inside a blockquote. */
+blockquote > ol,
+blockquote > ul {
+    box-sizing: border-box;
+}
+
 /* Figures */
 figure {
     padding: 0;
@@ -1120,6 +1129,40 @@ ol.paper-condition-list > li > ul {
     width: 100%;
     max-width: none;
     margin-left: 0;
+}
+
+/* Lists whose LaTeX labels are in parentheses, (a) or (1). The build marks
+   them only for papers whose manifest entry sets parenthesized_list_markers
+   (2026-12-15). A custom counter style keeps the list's start number. */
+@counter-style paren-decimal {
+    system: extends decimal;
+    prefix: "(";
+    suffix: ") ";
+}
+
+@counter-style paren-lower-alpha {
+    system: extends lower-alpha;
+    prefix: "(";
+    suffix: ") ";
+}
+
+@counter-style paren-lower-roman {
+    system: extends lower-roman;
+    prefix: "(";
+    suffix: ") ";
+}
+
+ol.paren-markers,
+ol.paren-markers[type="1"] {
+    list-style-type: paren-decimal;
+}
+
+ol.paren-markers[type="a"] {
+    list-style-type: paren-lower-alpha;
+}
+
+ol.paren-markers[type="i"] {
+    list-style-type: paren-lower-roman;
 }
 
 blockquote.paper-condition-heading {

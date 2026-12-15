@@ -62,6 +62,7 @@
         .abstract-toggle[open] summary::after { content: '−'; }
         .abstract-copy { padding: 0 0.9rem 0.9rem; }
         .abstract-copy p { width: 100%; margin: 0; font-size: 0.98rem; line-height: 1.72; color: #2b2a25; }
+        .abstract-copy p + p { margin-top: 0.8rem; }
         .home-math { font-style: italic; }
         @media (max-width: 1100px) {
             .home-hero, .research-grid { grid-template-columns: 1fr; gap: 2rem; }
@@ -93,6 +94,7 @@
                 <p>I work on AI safety. Right now, I'm using ideas from decision theory to train safer artificial agents.</p>
                 <p>I also do work in ethics, focusing on the moral importance of future generations.</p>
                 <p>You can email me at <a href="mailto:elliott.thornley@gmail.com">elliott.thornley@gmail.com</a>.</p>
+                <p>You can follow me on Twitter <a href="https://x.com/ElliottThornley">here</a>.</p>
                 <p>You can find my CV <a href="https://drive.google.com/file/d/1uHYlKb_ocoIyUpV_Go2LpYGQcNh1WCFs/view?usp=sharing">here</a>.</p>
             </div>
             <aside id="contact">
@@ -224,6 +226,16 @@
                 </section>
             </div>
             <section class="home-column ethics-column">
+                <h2 class="group-label epistemology-group-label">Epistemology</h2>
+                    <div class="item">
+                        <h3><a href="/src/writing/vegas-books-for-bayesianism/">Vegas Books for Bayesianism</a></h3>
+                        <p class="item-meta">2026</p>
+                        <p class="item-links"><a href="/src/writing/vegas-books-for-bayesianism/vegas-books-for-bayesianism.pdf">PDF</a></p>
+                        <details class="abstract-toggle">
+                            <summary>Abstract</summary>
+                            <div class="abstract-copy"><p>Dutch Book arguments are the best-known arguments for Bayesianism, but they depend on the Betting Prices Assumption. Roughly, this assumption says that you’re rationally required to put your money where your mouth is: if you’re 60% confident that <span class="home-math">A</span>, you must count $60 as a fair price for a bet that wins $100 if <span class="home-math">A</span> and nothing otherwise. That’s doubtful. Plausibly, you’re rationally permitted to assign money diminishing marginal utility, to be risk-, loss-, or regret-averse, or to decline gambles on principle.</p><p>I replace the Betting Prices Assumption with an Urn Assumption: if you’re more confident that <span class="home-math">A</span> than that a winning ball will be drawn from some urn, you’re rationally required to prefer a prize conditional on <span class="home-math">A</span> to that same prize conditional on a winning ball being drawn (and vice versa). Using the Urn Assumption, I construct Vegas Books: situations in which non-Bayesian agents are rationally required to choose a set of options that’s statewise dominated by another set that they could have chosen instead. None of the reasons for doubting the Betting Prices Assumption tell against the Urn Assumption, so Vegas Books provide a stronger foundation for Bayesianism than Dutch Books.</p></div>
+                        </details>
+                    </div>
                 <h2 class="group-label ethics-group-label">Ethics</h2>
                     <div class="item">
                         <h3><a href="/src/writing/non-identity-dilemma-person-affecting-views/">A Non-Identity Dilemma for Person-Affecting Views</a></h3>
