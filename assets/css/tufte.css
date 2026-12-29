@@ -1669,7 +1669,7 @@ figure:has(> figure) {
 
 figure.panel-figure:has(> figure:nth-of-type(2)):not(:has(> figure:nth-of-type(3))),
 figure:has(> figure:nth-of-type(2)):not(:has(> figure:nth-of-type(3))) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: var(--panel-columns, repeat(2, minmax(0, 1fr)));
 }
 
 figure.panel-figure > figure,
@@ -1920,8 +1920,12 @@ table th {
         grid-template-columns: 1fr;
     }
 
+    /* The two-panel selectors repeat the desktop rule's, which would
+       otherwise be more specific and keep the panels side by side. */
     figure.panel-figure,
-    figure:has(> figure) {
+    figure:has(> figure),
+    figure.panel-figure:has(> figure:nth-of-type(2)):not(:has(> figure:nth-of-type(3))),
+    figure:has(> figure:nth-of-type(2)):not(:has(> figure:nth-of-type(3))) {
         grid-template-columns: 1fr;
     }
 }
@@ -2151,4 +2155,35 @@ footer {
    roughly body-text size instead of being blown up to the full column. */
 figure.recovered-diagram img {
     width: var(--diagram-width, 100%) !important;
+}
+
+/* Pseudocode steps, one div per line, indented by loop depth. */
+.algline0,
+.algline1,
+.algline2,
+.algline3 {
+    margin: 0.3rem 0;
+}
+
+.algline0 > p,
+.algline1 > p,
+.algline2 > p,
+.algline3 > p {
+    margin: 0;
+}
+
+.algline1 {
+    padding-left: 1.6rem;
+}
+
+.algline2 {
+    padding-left: 3.2rem;
+}
+
+.algline3 {
+    padding-left: 4.8rem;
+}
+
+.nowrap-cell {
+    white-space: nowrap;
 }

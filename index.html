@@ -184,6 +184,16 @@
                         </details>
                     </div>
                     <div class="item">
+                        <h3><a href="/src/writing/shutdownable-agents-length-neutral-policy-optimization/">Shutdownable Agents through Length-Neutral Policy Optimization</a></h3>
+                        <p class="item-meta item-meta-authors">with Alec Harris and Leo Richter</p>
+                        <p class="item-meta"><em>NeurIPS Agents in the Wild Workshop</em>, 2026</p>
+                        <p class="item-links"><a href="https://arxiv.org/pdf/2612.39056">PDF</a></p>
+                        <details class="abstract-toggle">
+                            <summary>Abstract</summary>
+                            <div class="abstract-copy"><p>AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Optimization (LNPO): an algorithm for training agents to be neutral about their trajectory length. To test LNPO, we introduce gridworld environments that stand in for scenarios where agents can resist shutdown by scheming, sandbagging, avoiding monitoring, or acting differently under monitoring. We compare agents trained with PPO to agents trained with two variants of LNPO and observe that both variants reduce shutdown resistance by 42–76% without degrading performance in a control environment. In addition, we use LNPO to fine-tune Qwen2.5-7B-Instruct on a Tetris task and Olmo-3-7B on a sequential GSM8K task. In each case, the model can spend task points to influence the probability of early shutdown. We find that LNPO-trained models choose trajectory-length-neutral options substantially more often than GRPO-trained models, with both LNPO variants and GRPO improving task performance. In earlier Tetris runs, neutrality generalizes to environments with different numbers of available trajectory lengths. However, it does not generalize to scenarios where the model is asked explicitly if it would resist shutdown.</p></div>
+                        </details>
+                    </div>
+                    <div class="item">
                         <h3><a href="/src/writing/towards-shutdownable-agents-generalizing-stochastic-choice/">Towards Shutdownable Agents: Generalizing Stochastic Choice in RL Agents and LLMs</a></h3>
                         <p class="item-meta item-meta-authors">with Carissa Cullen, Harry Garland, Alexander Roman, Louis Thomson, and Christos Ziakas</p>
                         <p class="item-meta"><em>ICLR Agents in the Wild Workshop</em>, 2026</p>
